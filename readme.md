@@ -1,0 +1,2 @@
+# A button pulsation effect that adds a smooth animation when you hover over or click on a button
+# Эффект пульсации кнопки, который добавляет плавную анимацию при наведении курсора или нажатии на кнопку
